@@ -1,0 +1,276 @@
+/*==================================================
+    PORTFOLIO 2026
+    animation.css
+==================================================*/
+/*==========================
+    TRANSITION GLOBAL
+==========================*/
+* {
+    transition: .35s ease;
+}
+/*==========================
+    FLOATING PROFILE IMAGE
+==========================*/
+.home-image img {
+    animation: floating 5s ease-in-out infinite;
+}
+@keyframes floating {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-18px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+/*==========================
+    NEON GLOW
+==========================*/
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 8px #00E5FF;
+    }
+    50% {
+        box-shadow:
+            0 0 18px #00E5FF,
+            0 0 40px #3B82F6;
+    }
+    100% {
+        box-shadow: 0 0 8px #00E5FF;
+    }
+}
+.btn {
+    animation: glow 3s infinite;
+}
+/*==========================
+    BUTTON HOVER
+==========================*/
+.btn:hover {
+    transform: translateY(-8px) scale(1.03);
+}
+/*==========================
+    ICON HOVER
+==========================*/
+.social a:hover {
+    transform: translateY(-8px) rotate(360deg);
+}
+/*==========================
+    PROJECT CARD
+==========================*/
+.project-card {
+    transition: .5s;
+}
+.project-card:hover {
+    transform:
+        translateY(-15px) scale(1.03);
+}
+/*==========================
+    ABOUT CARD
+==========================*/
+.about-info div {
+    transition: .45s;
+}
+.about-info div:hover {
+    transform:
+        translateY(-12px);
+}
+/*==========================
+    PROGRESS BAR
+==========================*/
+.progress-bar {
+    animation: progressGlow 2.5s infinite;
+}
+@keyframes progressGlow {
+    0% {
+        filter: brightness(1);
+    }
+    50% {
+        filter: brightness(1.5);
+    }
+    100% {
+        filter: brightness(1);
+    }
+}
+/*==========================
+    IMAGE HOVER
+==========================*/
+.project-card img {
+    transition: .6s;
+}
+.project-card:hover img {
+    transform: scale(1.08);
+}
+/*==========================
+    INPUT
+==========================*/
+.contact-form input:focus,
+.contact-form textarea:focus {
+    transform: scale(1.02);
+}
+/*==========================
+    NAVBAR LINK
+==========================*/
+.nav-links a {
+    transition: .35s;
+}
+.nav-links a:hover {
+    letter-spacing: 1px;
+}
+/*==========================
+    LOGO
+==========================*/
+.logo {
+    transition: .5s;
+}
+.logo:hover {
+    color: #00E5FF;
+    text-shadow:
+        0 0 10px #00E5FF,
+        0 0 25px #00E5FF;
+}
+/*==========================
+    SECTION TITLE
+==========================*/
+.section-title h2 {
+    animation: titleGlow 4s infinite;
+}
+@keyframes titleGlow {
+    0% {
+        text-shadow: none;
+    }
+    50% {
+        text-shadow:
+            0 0 15px #00E5FF,
+            0 0 40px #00E5FF;
+    }
+    100% {
+        text-shadow: none;
+    }
+}
+/*==========================
+    FADE UP
+==========================*/
+.fade-up {
+    animation: fadeUp .8s ease forwards;
+}
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/*==========================
+    ZOOM IN
+==========================*/
+.zoom {
+    animation: zoom .7s ease;
+}
+@keyframes zoom {
+    from {
+        opacity: 0;
+        transform: scale(.7);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+/*==========================
+    SLIDE LEFT
+==========================*/
+.slide-left {
+    animation: slideLeft .8s ease;
+}
+@keyframes slideLeft {
+    from {
+        transform: translateX(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+/*==========================
+    SLIDE RIGHT
+==========================*/
+.slide-right {
+    animation: slideRight .8s ease;
+}
+@keyframes slideRight {
+    from {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+/*==========================
+    PULSE
+==========================*/
+.pulse {
+    animation: pulse 2s infinite;
+}
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+/*==========================
+    SCROLL INDICATOR
+==========================*/
+.scroll-down {
+    animation: scrollDown 2s infinite;
+}
+@keyframes scrollDown {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(12px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+/*==========================
+    SPINNER
+==========================*/
+.spinner {
+    animation: spin 1s linear infinite;
+}
+/*==========================
+    FOOTER ICON
+==========================*/
+footer i:hover {
+    color: #00E5FF;
+    transform: translateY(-6px);
+}
+/*==========================
+    SMOOTH APPEAR
+==========================*/
+.show {
+    animation: show .7s ease forwards;
+}
+@keyframes show {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

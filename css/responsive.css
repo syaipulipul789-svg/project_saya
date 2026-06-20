@@ -1,0 +1,111 @@
+/*==================================================
+    RESPONSIVE DESIGN - PORTFOLIO 2026
+==================================================*/
+/*==========================
+    LAPTOP / TABLET BESAR
+==========================*/
+@media (max-width: 1024px) {
+    section {
+        padding: 100px 6%;
+    }
+    .home {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .home-image img {
+        width: 320px;
+        margin: auto;
+    }
+    .about-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+    .nav-links {
+        gap: 25px;
+    }
+}
+/*==========================
+    TABLET
+==========================*/
+@media (max-width: 768px) {
+    .navbar {
+        width: 92%;
+    }
+    .nav-links {
+        position: fixed;
+        top: 80px;
+        right: -100%;
+        width: 250px;
+        height: 100vh;
+        background: #0B1120;
+        flex-direction: column;
+        padding: 40px;
+        transition: .4s;
+        box-shadow: 0 0 30px rgba(0, 229, 255, .2);
+    }
+    .nav-links.active {
+        right: 0;
+    }
+    #menu {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+    }
+    #menu span {
+        width: 25px;
+        height: 3px;
+        background: #fff;
+        border-radius: 5px;
+    }
+    .home h1 {
+        font-size: 45px;
+    }
+    .home h2 {
+        font-size: 25px;
+    }
+    .buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+}
+/*==========================
+    HP
+==========================*/
+@media (max-width: 480px) {
+    section {
+        padding: 80px 5%;
+    }
+    .home h1 {
+        font-size: 32px;
+    }
+    .home h2 {
+        font-size: 20px;
+    }
+    .section-title h2 {
+        font-size: 28px;
+    }
+    .about-info {
+        grid-template-columns: 1fr;
+    }
+    .filter-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    .filter-buttons button {
+        width: 100%;
+        max-width: 250px;
+    }
+    .contact-info h3 {
+        font-size: 26px;
+    }
+    .contact-form button {
+        width: 100%;
+    }
+}
